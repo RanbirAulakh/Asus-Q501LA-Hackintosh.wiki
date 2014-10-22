@@ -35,11 +35,17 @@ It will take a while, be patient.
 
 ### Boot to Installer
 * Press `esc` to open Boot Menu and boot as USB
-* When you get to CLOVER bootloader, type in `-v', then you should be able to reach installer.
+* When you get to CLOVER bootloader, type in `-v`, then you should be able to reach installer.
 * Then go to Utilities > Disk Utility > Format your HDD as Mac Journaled and you should install.
 
 ### Boot to Mac
 * You should be able to boot to Mac, no problem.
 * Once you reach to Mac, download Clover and tick these options and install
+
+![](http://gyazo.com/2d13401618b046f605df1a10273c50d3.png)
+
+* After that, you will see EFI partition on your Desktop. Extract the EFI folder (from Github) and place them in EFI partition.
+* Then, you open Kext Utility and install `AppleHDA` and `CodecCommander`.
+* Reboot and boom, you are done!
 
 Special thanks to Rehabman, InsanelyMac, pokenguyen(for the pictures)
