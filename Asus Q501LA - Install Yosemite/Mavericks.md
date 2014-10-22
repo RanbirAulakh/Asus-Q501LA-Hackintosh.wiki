@@ -1,0 +1,45 @@
+Hello,
+
+Here is a tutorial how to install Mavericks/Yosemite on your laptop, Asus Q501LA. Before we go on, just let you know that sleep does not work. 
+
+Download the [contents of DSDT/SSDT and kexts](https://github.com/RanbirAulakh/Asus-Q501LA-Hackintosh).
+
+Since this laptop has UEFI motherboard, you will need to use Clover bootloader. Chameleon or Chimera will not work. 
+
+## **Create a Mavericks/Yosemite USB Installer**
+
+### Requirements
+* 8GB+ USB
+* Mavericks or Yosemite AppStore
+* EFI zip file, [link](https://github.com/RanbirAulakh/Asus-Q501LA-Hackintosh)
+* Access to Mac
+
+### Burn Mavericks/Yosemite to USB
+* Open Disk Utility
+* Create two partitions
+* Name one as CLOVER (Format as MS DOS) and other one as Untitled (Formate as Mac Journaled) and Boot Options as MBR
+* Then click Apply
+
+![](http://farm6.staticflickr.com/5521/12475004833_baec2d51ba_o.jpg)
+
+* Open Terminal
+* Type in:
+`sudo /Applications/Install\ OS\ X\ Yosemite.app/Contents/Resources/createinstallmedia --volume  /Volumes/MacUSB --applicationpath /Applications/Install\ OS\ X\ Yosemite.app --nointeraction`
+
+It will take a while, be patient.
+
+* Once it's done, then extract the EFI folder and place them in CLOVER partition.
+
+### BIOs Setting
+* Turn off CSM, Vt-d, Boot Secure, Wake on Lid
+
+### Boot to Installer
+* Press `esc` to open Boot Menu and boot as USB
+* When you get to CLOVER bootloader, type in `-v', then you should be able to reach installer.
+* Then go to Utilities > Disk Utility > Format your HDD as Mac Journaled and you should install.
+
+### Boot to Mac
+* You should be able to boot to Mac, no problem.
+* Once you reach to Mac, download Clover and tick these options and install
+
+Special thanks to Rehabman, InsanelyMac, pokenguyen(for the pictures)
