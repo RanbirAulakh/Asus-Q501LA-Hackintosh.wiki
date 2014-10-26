@@ -19,14 +19,14 @@ Since this laptop has UEFI motherboard, you will need to use Clover bootloader. 
 ### Burn Mavericks/Yosemite to USB
 * Open Disk Utility
 * Create two partitions
-* Name one as CLOVER (Format as MS DOS) and other one as Untitled (Formate as Mac Journaled) and Boot Options as MBR
+* Name one as CLOVER (Format as MS DOS) and other one as UNTITLED (Formate as Mac Journaled) and Boot Options as MBR
 * Then click Apply
 
 ![](http://farm6.staticflickr.com/5521/12475004833_baec2d51ba_o.jpg)
 
 * Open Terminal
 * Type in:
-`sudo /Applications/Install\ OS\ X\ Yosemite.app/Contents/Resources/createinstallmedia --volume  /Volumes/MacUSB --applicationpath /Applications/Install\ OS\ X\ Yosemite.app --nointeraction`
+`sudo /Applications/Install\ OS\ X\ Yosemite.app/Contents/Resources/createinstallmedia --volume  /Volumes/UNTITLED --applicationpath /Applications/Install\ OS\ X\ Yosemite.app --nointeraction`
 
 It will take a while, be patient.
 
