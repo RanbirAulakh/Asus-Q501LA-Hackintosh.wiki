@@ -32,7 +32,7 @@ It will take a while, be patient.
 
 * Once it's done, then extract the EFI folder and place them in CLOVER partition.
 
-### BIOs Setting
+### BIOS Setting
 * Turn off CSM, Vt-d, Boot Secure, Wake on Lid
 
 ### Boot to Installer
