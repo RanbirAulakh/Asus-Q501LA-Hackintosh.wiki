@@ -26,7 +26,7 @@ Since this laptop has UEFI motherboard, you will need to use Clover bootloader. 
 
 * Open Terminal
 * Type in:
-`sudo /Applications/Install\ OS\ X\ Yosemite.app/Contents/Resources/createinstallmedia --volume  /Volumes/UNTITLED --applicationpath /Applications/Install\ OS\ X\ Yosemite.app --nointeraction`
+`sudo /Applications/Install\ OS\ X\ Yosemite.app/Contents/Resources/createinstallmedia --volume  /Volumes/Untitled --applicationpath /Applications/Install\ OS\ X\ Yosemite.app --nointeraction`
 
 It will take a while, be patient.
 
