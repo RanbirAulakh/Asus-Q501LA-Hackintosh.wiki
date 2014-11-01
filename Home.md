@@ -47,7 +47,7 @@ It will take a while, be patient.
 ![](http://gyazo.com/2d13401618b046f605df1a10273c50d3.png)
 
 * After that, you will see EFI partition on your Desktop. Extract the EFI folder (from Github) and place them in EFI partition.
-* Then, you open Kext Utility and install `AppleHDA` and `CodecCommander`.
+* Then, you open Kext Utility and install `AppleHDA, `CodecCommander`, and 'GenericUSBXHCI`
 * Reboot and boom, you are done!
 
 Special thanks to Rehabman, InsanelyMac, pokenguyen(for the pictures)
