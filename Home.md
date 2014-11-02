@@ -2,7 +2,7 @@ Hello,
 
 Install Yosemite/Mavericks on Asus Q501LA
 
-Here is a tutorial how to install Mavericks/Yosemite on your laptop, Asus Q501LA.
+Here is a tutorial how to install Yosemite on your laptop, Asus Q501LA.
 
 Download the [contents of DSDT/SSDT and kexts](https://github.com/RanbirAulakh/Asus-Q501LA-Hackintosh).
 
