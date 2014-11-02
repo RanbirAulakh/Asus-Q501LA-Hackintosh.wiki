@@ -2,7 +2,7 @@ Hello,
 
 Install Yosemite/Mavericks on Asus Q501LA
 
-Here is a tutorial how to install Mavericks/Yosemite on your laptop, Asus Q501LA. Before we go on, just let you know that sleep does not work. 
+Here is a tutorial how to install Mavericks/Yosemite on your laptop, Asus Q501LA.
 
 Download the [contents of DSDT/SSDT and kexts](https://github.com/RanbirAulakh/Asus-Q501LA-Hackintosh).
 
@@ -33,12 +33,14 @@ It will take a while, be patient.
 * Once it's done, then extract the EFI folder and place them in CLOVER partition.
 
 ### BIOS Setting
-* Turn off CSM, Vt-d, Boot Secure, Wake on Lid
+* Turn off CSM, Vt-d, Boot Secure, Wake on Lid, PreXCHCI to Smart Auto
 
 ### Boot to Installer
 * Press `esc` to open Boot Menu and boot as USB
 * When you get to CLOVER bootloader, type in `-v`, then you should be able to reach installer.
 * Then go to Utilities > Disk Utility > Format your HDD as Mac Journaled and you should install.
+
+If you are having a problem with a graphic (like messy video), close the laptop lid and open the lid. That should solve your graphical issue.
 
 ### Boot to Mac
 * You should be able to boot to Mac, no problem.
@@ -47,7 +49,7 @@ It will take a while, be patient.
 ![](http://gyazo.com/2d13401618b046f605df1a10273c50d3.png)
 
 * After that, you will see EFI partition on your Desktop. Extract the EFI folder (from Github) and place them in EFI partition.
-* Then, you open Kext Utility and install `AppleHDA, `CodecCommander`, and 'GenericUSBXHCI`
+* Then, you open Kext Utility and install `AppleHDA`, `CodecCommander`, and `GenericUSBXHCI`
 * Reboot and boom, you are done!
 
 Special thanks to Rehabman, InsanelyMac, pokenguyen(for the pictures)
