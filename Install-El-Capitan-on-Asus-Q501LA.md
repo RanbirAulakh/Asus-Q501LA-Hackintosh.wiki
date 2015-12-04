@@ -1,4 +1,4 @@
-Download the [EFI zip file](https://github.com/RanbirAulakh/Asus-Q501LA-Hackintosh) from my repository.
+Download the [EFI zip file](https://github.com/RanbirAulakh/Asus-Q501LA-Hackintosh/releases/tag/1.0) from my repository.
 Since this laptop has UEFI motherboard, you will need to use [clover bootloader](http://sourceforge.net/projects/cloverefiboot/). Chameleon or Chimera will not work!
 
 ## **Create a El Capitan USB Installer**
@@ -6,7 +6,7 @@ Since this laptop has UEFI motherboard, you will need to use [clover bootloader]
 ### Requirements
 * 8GB+ USB
 * El Capitan from AppStore
-* EFI zip file, [link](https://github.com/RanbirAulakh/Asus-Q501LA-Hackintosh)
+* EFI zip file, [link](https://github.com/RanbirAulakh/Asus-Q501LA-Hackintosh/releases/tag/1.0)
 * Access to Mac
 
 ### Burn El Capitan to USB
