@@ -4,6 +4,8 @@ Hello,
 
 Install Yosemite/Mavericks on Asus Q501LA, **are you installing 10.10.2 or above?** [Go here to read more information!](https://github.com/gvkt/Asus-Q501LA-Hackintosh/wiki)
 
+------------------------------------------------------------------------------------
+
 Here is a tutorial how to install Yosemite on your laptop, Asus Q501LA.
 
 Download the [contents of DSDT/SSDT and kexts](https://github.com/RanbirAulakh/Asus-Q501LA-Hackintosh).
