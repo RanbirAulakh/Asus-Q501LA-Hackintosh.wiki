@@ -50,7 +50,7 @@ If you are having a problem with a graphic (like messy video), close the laptop 
 ![](http://gyazo.com/2d13401618b046f605df1a10273c50d3.png)
 
 * After that, you will see EFI partition on your Desktop. Extract the EFI folder (from Github) and place them in EFI partition.
-* Then, you open Kext Utility and install `AppleHDA`, `CodecCommander`, `FakePCIID_HD4600_HD4400`, `FakePCIID`, `ApplePS2SmartTouchPad` and `GenericUSBXHCI`
+* Then, you open Kext Utility and install `AppleHDA`, `CodecCommander`, `FakePCIID_Intel_HD_Graphics`, `FakePCIID`, `ApplePS2SmartTouchPad` and `GenericUSBXHCI`
 * Reboot and boom, you are done!
 
 Special thanks for [gvkt](https://github.com/gvkt/Asus-Q501LA-Hackintosh/wiki) for updating Yosemite and explaining the situations for graphics and audio.
