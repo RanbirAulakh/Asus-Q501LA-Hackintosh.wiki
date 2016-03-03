@@ -34,7 +34,7 @@ It will take a while, be patient.
 * Once it's done, then extract the EFI folder and place them in root of CLOVER partition.
 
 ### BIOS Setting
-* Turn off CSM, Vt-d, Boot Secure, Wake on Lid, PreXCHCI to Smart Auto
+* Turn off `CSM, Vt-d, Boot Secure, Wake on Lid, PreXCHCI to Smart Auto`
 
 ### Boot to Installer
 * Press `esc` to open Boot Menu and boot as USB
