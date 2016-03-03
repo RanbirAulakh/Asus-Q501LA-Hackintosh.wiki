@@ -7,7 +7,7 @@ Since this laptop has UEFI motherboard, you will need to use [clover bootloader]
 * 8GB+ USB
 * El Capitan from AppStore
 * EFI zip file, [link](https://github.com/RanbirAulakh/Asus-Q501LA-Hackintosh/releases/tag/1.0)
-* FAKEPCIID [link](https://bitbucket.org/RehabMan/os-x-fake-pci-id/downloads)
+* FakePCIID [link](https://bitbucket.org/RehabMan/os-x-fake-pci-id/downloads)
 * Access to Mac
 
 ### Burn El Capitan to USB
