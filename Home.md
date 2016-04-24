@@ -23,10 +23,10 @@ Since this laptop has UEFI motherboard, you will need to use Clover bootloader. 
 ### Burn Mavericks/Yosemite to USB
 * Open Disk Utility
 * Create two partitions
-* Name one as CLOVER (Format as MS DOS) and other one as Untitled (Formate as Mac Journaled) and Boot Options as MBR
+* Name one as CLOVER (Format as MS DOS) and other one as Untitled (Format as Mac Journaled) and Boot Options as MBR
 * Then click Apply
 
-![](http://farm6.staticflickr.com/5521/12475004833_baec2d51ba_o.jpg)
+![](https://camo.githubusercontent.com/08f1d185d23edf9ef14b7b5a0efbec74cd9a44fb/687474703a2f2f692e696d6775722e636f6d2f69426163507a682e706e67)
 
 * Open Terminal
 * Type in:
