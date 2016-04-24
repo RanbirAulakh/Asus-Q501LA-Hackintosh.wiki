@@ -28,6 +28,7 @@ NOTE: El Capitan Disk Utility may not allow you to create partitions on USBs if 
 * *Where X is the disk number listed under Disk Utility*
 * *WARNING: ALL DATA WILL BE LOST ON TARGET VOLUME (PLEASE DOUBLE CHECK DISK#)*
 
+Installing El Capitan installer to USB
 * Open Terminal
 * Type in:
 
