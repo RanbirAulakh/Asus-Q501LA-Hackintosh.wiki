@@ -20,7 +20,7 @@ NOTE: El Capitan Disk Utility may not allow you to create partitions on USBs if 
 * Open Terminal
 * Type In:
 <div class="bbcode_container">
-	<div class="bbcode_description">Code:</div>
+	<div class="bbcode_description"></div>
          diskutil partitionDisk diskX \ 2 MBR \ MS-DOS CLOVER 200M \ HFS+ ElCapInstaller R
 </div><br>
 
