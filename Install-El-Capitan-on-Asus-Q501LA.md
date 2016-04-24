@@ -19,6 +19,7 @@ Since this laptop has UEFI motherboard, you will need to use [clover bootloader]
 NOTE: El Capitan Disk Utility may not allow you to create partitions on USBs if this occurs -
 * Open Terminal
 * Type In:
+
 <div class="bbcode_container">
 	<div class="bbcode_description">code:</div>
          diskutil partitionDisk diskX \ 2 MBR \ MS-DOS CLOVER 200M \ HFS+ ElCapInstaller R
@@ -29,6 +30,7 @@ NOTE: El Capitan Disk Utility may not allow you to create partitions on USBs if 
 
 * Open Terminal
 * Type in:
+
 <div class="bbcode_container">
 	<div class="bbcode_description">code:</div>
          sudo /Applications/Install\ OS\ X\ El\ Capitan.app/Contents/Resources/createinstallmedia --
