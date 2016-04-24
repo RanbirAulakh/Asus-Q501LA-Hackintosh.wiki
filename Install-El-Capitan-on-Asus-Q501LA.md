@@ -24,12 +24,15 @@ NOTE: El Capitan Disk Utility may not allow you to create partitions on USBs if 
          diskutil partitionDisk diskX \ 2 MBR \ MS-DOS CLOVER 200M \ HFS+ ElCapInstaller R
 </div><br>
 
-* Where X is the disk number listed under Disk Utility*
-* WARNING: ALL DATA WILL BE LOST ON TARGET VOLUME (PLEASE DOUBLE CHECK DISK#)*
+*Where X is the disk number listed under Disk Utility*
+*WARNING: ALL DATA WILL BE LOST ON TARGET VOLUME (PLEASE DOUBLE CHECK DISK#)*
 
 * Open Terminal
 * Type in:
-`sudo /Applications/Install\ OS\ X\ El\ Capitan.app/Contents/Resources/createinstallmedia --volume /Volumes/ElCapInstaller --applicationpath /Applications/Install\ OS\ X\ El\ Capitan.app --nointeraction`
+<div class="bbcode_container">
+	<div class="bbcode_description"></div>
+         sudo /Applications/Install\ OS\ X\ El\ Capitan.app/Contents/Resources/createinstallmedia --volume /Volumes/ElCapInstaller --applicationpath /Applications/Install\ OS\ X\ El\ Capitan.app --nointeraction
+</div><br>
 
 It will take a while, be patient.
 
