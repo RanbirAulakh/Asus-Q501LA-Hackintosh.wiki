@@ -19,12 +19,13 @@ Since this laptop has UEFI motherboard, you will need to use [clover bootloader]
 NOTE: El Capitan Disk Utility may not allow you to create partitions on USBs if this occurs -
 * Open Terminal
 * Type In:
-`diskutil partitionDisk diskX \
-  2 MBR \
-  MS-DOS CLOVER 200M \
-  HFS+ ElCapInstaller R`
-* Where X is the disk number listed under Disk Utility
-* WARNING: ALL DATA WILL BE LOST ON TARGET VOLUME (PLEASE DOUBLE CHECK DISK#)
+<div class="bbcode_container">
+	<div class="bbcode_description">Code:</div>
+         diskutil partitionDisk diskX \ 2 MBR \ MS-DOS CLOVER 200M \ HFS+ ElCapInstaller R
+</div><br>
+
+* Where X is the disk number listed under Disk Utility*
+* WARNING: ALL DATA WILL BE LOST ON TARGET VOLUME (PLEASE DOUBLE CHECK DISK#)*
 
 * Open Terminal
 * Type in:
