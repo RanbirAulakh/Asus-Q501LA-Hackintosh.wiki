@@ -31,11 +31,8 @@ NOTE: El Capitan Disk Utility may not allow you to create partitions on USBs if 
 * Open Terminal
 * Type in:
 
-<div class="bbcode_container">
-sudo /Applications/Install\ OS\ X\ El\ Capitan.app/Contents/Resources/createinstallmedia --
-         volume /Volumes/ElCapInstaller --applicationpath /Applications/Install\ OS\ X\ El\ Capitan.app -- 
-         nointeraction
-</div><br>
+'sudo /Applications/Install\ OS\ X\ El\ Capitan.app/Contents/Resources/createinstallmedia --volume /Volumes/ElCapInstaller --applicationpath /Applications/Install\ OS\ X\ El\ Capitan.app --nointeraction'
+
 
 It will take a while, be patient.
 
